@@ -1,0 +1,28 @@
+# Build output directory
+/build/
+/out/
+/dist/
+
+# Object files
+*.o
+*.a
+*.so
+*.dylib
+
+# Generic binary formats
+*.out
+*.bin
+*.elf
+*.exe
+
+# Editor / OS noise
+.DS_Store
+*~
+*.swp
+
+# IDEs
+.vscode/
+.idea/
+
+# Docker / temp
+tmp/
